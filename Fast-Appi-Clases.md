@@ -20,7 +20,7 @@
 
      <script> $(document).ready(function()
      {
-         var My_app = new doc("acv","sc");
+         var My_app = new fast_appi("acv","sc");
          My_app.main();
       });</script>
 
